@@ -1,0 +1,14 @@
+torch>=2.1.0
+transformers>=4.40.0
+peft>=0.10.0
+bitsandbytes>=0.43.0
+accelerate>=0.30.0
+datasets>=2.19.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+albumentations>=1.4.0
+huggingface_hub>=0.23.0
+nbformat>=5.10.0
